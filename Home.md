@@ -6,5 +6,7 @@ A very simple plugin that displays all web resources from a Dynamics 365 organiz
 ![One button press](https://www.retric.is/images/blog/018/webresource_consumption_dynamics365_plugin.png)
 
 
-The idea for this plugin came because the numbers from the new Dynamics 365 capacity dashboards made no sense at all so we [https://www.dynamics365.is/knowledgebase/article/BLG-01018/en-US](Blog artice on Dynamics 365 web resource capacity) about it.
+The idea for this plugin came because the numbers from the new Dynamics 365 capacity dashboards made no sense at all so we [https://www.dynamics365.is/knowledgebase/article/BLG-01018/en-US](Blog artice on Dynamics 365 web resources) about it.
+
+Screenshot of output:``
 ![Example of the plugin output](https://www.retric.is/images/webresource_consumption_dynamics365.png)
